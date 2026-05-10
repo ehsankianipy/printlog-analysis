@@ -3,4 +3,3 @@ pillow
 numpy
 requests
 gunicorn
-flask-cors
